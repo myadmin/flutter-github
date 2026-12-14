@@ -28,7 +28,7 @@ dependencies:
   # 唤起系统浏览器打开 GitHub 仓库、授权页与外部链接
   url_launcher: ^6.3.3
   # 渲染仓库 README 与 Issue / 评论的 Markdown 内容
-  flutter_markdown_plus: ^1.0.12
+  flutter_markdown_plus: ^1.1.0
   flutter_secure_storage: ^11.2.0
   crypto: ^3.0.8
 
